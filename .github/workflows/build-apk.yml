@@ -24,7 +24,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Build index.html
-        run: python3 build/build.py
+        run: python3 tools/build_index.py
 
       - name: Build debug APK
         run: gradle --no-daemon assembleDebug

@@ -26,14 +26,14 @@
 app/src/main/assets/index.html   # 单文件成品（build.py 生成，勿手改）
 src/template.html / style.css / game.js
 data/bank.json                   # 1476 条词汇（ko / zh / 例句）
-build/build.py                   # 内联打包：CSS + JS + 词库 → index.html
+tools/build_index.py             # 内联打包：CSS + JS + 词库 → index.html
 app/src/main/java/com/koreancashquest/app/MainActivity.kt  # TTS 桥 + 语音识别桥
 ```
 
 ## 构建
 
 ```bash
-python3 build/build.py          # 生成 assets/index.html
+python3 tools/build_index.py    # 生成 assets/index.html
 gradle assembleDebug            # 或 Android Studio 打开本工程
 ```
 
