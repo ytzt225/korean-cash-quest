@@ -12,8 +12,8 @@
     </queries>
 
     <application
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="KOREAN STEP PRO"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:label="Korean Cash Quest"
         android:usesCleartextTraffic="false"
         android:hardwareAccelerated="true">
         <activity

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Korean Cash Quest</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wallet" onclick="go('shop')"><span class="coin"></span><span id="coinsTop">0</span></div>
+  <div class="lvl">
+    <span id="lvlTxt">Lv.1</span>
+    <div class="lvlbar"><i id="lvlFill"></i></div>
+  </div>
+  <button class="iconbtn" onclick="go('settings')">⚙</button>
+</button>
+</div>
+
+<div id="app"></div>
+
+<div class="tabbar" id="tabbar">
+  <button class="tab on" data-tab="home" onclick="go('home')"><span>🗺</span>闯关</button>
+  <button class="tab" data-tab="quick" onclick="go('quick')"><span>⚡</span>冲榜</button>
+  <button class="tab" data-tab="shop" onclick="go('shop')"><span>🛒</span>商店</button>
+  <button class="tab" data-tab="tasks" onclick="go('tasks')"><span>🎯</span>任务</button>
+  <button class="tab" data-tab="me" onclick="go('me')"><span>🙂</span>我的</button>
+</div>
+
+<div id="toastHost"></div>
+
+<script>window.BANK = /*__DATA__*/;</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

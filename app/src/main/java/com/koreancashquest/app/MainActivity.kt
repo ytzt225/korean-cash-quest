@@ -1,4 +1,4 @@
-package com.koreansteppro.app
+package com.koreancashquest.app
 
 import android.Manifest
 import android.app.Activity

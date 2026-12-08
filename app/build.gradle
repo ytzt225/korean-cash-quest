@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace 'com.koreansteppro.app'
+    namespace 'com.koreancashquest.app'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.koreansteppro.app'
+        applicationId 'com.koreancashquest.app'
         minSdk 23
         targetSdk 35
-        versionCode 15
-        versionName '3.2'
+        versionCode 1
+        versionName '1.0'
     }
 
     compileOptions {
